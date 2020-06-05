@@ -15,15 +15,17 @@ The following guide will include version names to illustrate releasing version `
 * Push the tag: 
     > git push origin v0.4.0
 
-# Making the releases [draft]
+# Making the releases
 * Go to https://github.com/mapbox/turf-swift/releases
-* Make sure that current Draft Release is `v0.4.0` and `Publish release` it.
+* Click Edit the draft release.
+* Make sure that current Draft Release is tagged `v0.4.0` and `Publish release` it.
 * Click Draft a new release
-* In the Tag version dropdown, select the new tag for the future version(`v0.4.1` for example).
+* In the Tag version dropdown, select the new tag (or write down expected tag name) for the future version(`v0.4.1` for example).
 * Prepend the changes with: `[Changes](https://github.com/mapbox/turf-swift/compare/v0.4.0...v0.4.1) since [v0.4.0](https://github.com/mapbox/turf-swift/releases/tag/v0.4.0):`.
 * Make sure you are using the appropriate version number
+* Click `Save Draft`.
 
-# Pushing to CocoaPods [draft]
+# Pushing to CocoaPods
 
 Make sure you use CocoaPods 1.7.0 or newer.
 
@@ -31,5 +33,5 @@ Make sure you use CocoaPods 1.7.0 or newer.
 
 If pod trunk push command fails due to warnings, open an issue about the warnings. If the warnings are benign, then rerun the rest of the commands passing `--allow-warnings`.
 
-# Finally [draft]
+# Finally
 * Move unfinished tickets and open PRs off of the milestone corresponding to this release and onto an upcoming milestone, and close the current milestone.
