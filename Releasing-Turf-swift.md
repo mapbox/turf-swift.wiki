@@ -2,14 +2,8 @@ The following guide will include version names to illustrate releasing version `
 
 # Code level changes
 * Create a new branch.
-* Update the internal and marketing version: `agvtool next-version -all && agvtool new-marketing-version $VERSION_NUMBER`.
-    > agvtool next-version -all && agvtool new-marketing-version 0.4.0
-* Update `*.podspec` to appropriate new version.
-* Verify `*.podspec` contains correct `deployment_target`, `source_files`, `frameworks` and other attributes if it was changed in the release.
-* If this is a minor version, update versions in `README.md`.
-* If changes were made to `Requirements` or `Installation` process - verify those sections are updated accordingly.
-* Create a new PR.
-* Once the PR is merged, pull `master` locally.
+* Run `./scripts/update-version.sh v9.8.7`, where _9.8.7_ is the semver-compliant version. Commit the resulting changes with a commit message like v9.8.7 and open a PR to get it reviewed and merged.
+* Once the PR is merged, pull `main` locally.
 * Create a new tag, example: 
     > git tag v0.4.0
 * Push the tag: 
