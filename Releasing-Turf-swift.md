@@ -21,11 +21,11 @@ You can carry out some of these steps parallel to the previous section while you
 1. In the tag version dropdown, select the tag you pushed in the previous section.
 1. If this is a prerelease, add release notes based on changes since the previous prerelease. Otherwise, list the changes compared to the previous _final_ release. Start each breaking change with ⚠️, and end each change with a link to the PR. (Unlike the changelog, release notes accept `#123` syntax for linking to PRs.)
 1. Prepend the prologue (substituting the old, new, old, and old release, respectively):
-   ```md
+   ```markdown
    [Changes](https://github.com/mapbox/turf-swift/compare/v9.8.7...v9.9.0) since [v9.8.7](https://github.com/mapbox/turf-swift/releases/tag/v9.8.7):
    ```
 1. Append the epilogue:
-   ```md
+   ```markdown
    Documentation is [available online](https://mapbox.github.io/turf-swift/) or within Xcode.
    ```
 1. Check “This is a pre-release” if applicable, then click “Publish release”.
