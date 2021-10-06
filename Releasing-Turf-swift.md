@@ -27,5 +27,18 @@ Make sure you use CocoaPods 1.7.0 or newer.
 
 If pod trunk push command fails due to warnings, open an issue about the warnings. If the warnings are benign, then rerun the rest of the commands passing `--allow-warnings`.
 
+## Update the documentation
+
+_Takes less than 5 minutes_
+
+Publish the new release’s docset by running the following commands:
+
+```bash
+git checkout v#.#.#
+OUTPUT=#.#.# ./scripts/document.sh
+git add #.#.# && git checkout gh-pages && git pull && git commit -m v#.#.# && git push
+git checkout -
+```
+
 # Finally
 * Move unfinished tickets and open PRs off of the milestone corresponding to this release and onto an upcoming milestone, and close the current milestone.
