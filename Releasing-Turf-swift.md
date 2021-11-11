@@ -6,9 +6,11 @@ _Takes 10–15 minutes_
 
 1. Decide on a semver-compliant version number according to [these guidelines](https://github.com/mapbox/mapbox-gl-native/wiki/Versions-and-tagging#mapbox-ios-sdk). The version number should be of the form 9.8.7-alpha.1, 9.8.7-beta.1, 9.8.7-rc.1 (for a release candidate), or 9.8.7 (for a final release).
 1. Create a new branch, such as `myname-v9.8.7`.
-1. Run `./scripts/update-version.sh v9.8.7`, where _9.8.7_ is the semver-compliant version you chose in step 1. Commit the resulting changes with a commit message like `v9.8.7` and open a PR to get it reviewed and merged.
+1. Run `./scripts/update-version.sh v9.8.7`, where _9.8.7_ is the semver-compliant version you chose in step 
+1. Commit the resulting changes with a commit message like `v9.8.7` and open a PR to get it reviewed and merged.
 1. Once the PR is merged, switch back to `main` and pull the latest changes from origin/main.
-1. Create a tag using `git tag v9.8.7`, where _9.8.7_ is the semver-compliant version you chose in step 1. Push the tag by running `git push origin v9.8.7`.
+1. Create a tag using `git tag v9.8.7`, where _9.8.7_ is the semver-compliant version you chose in step 
+1. Push the tag by running `git push origin v9.8.7`.
 
 ## Publish the release
 
