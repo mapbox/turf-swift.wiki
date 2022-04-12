@@ -18,7 +18,7 @@ _Takes 10–15 minutes_
 
 You can carry out some of these steps parallel to the previous section while you wait for a PR approval:
 
-1. [Draft a new release](https://github.com/mapbox/mapbox-navigation-ios/releases/new/).
+1. [Draft a new release](https://github.com/mapbox/turf-swift/releases/new/).
 1. Title the release `v9.8.7` (where _9.8.7_ is the new version).
 1. In the tag version dropdown, select the tag you pushed in the previous section.
 1. If this is a prerelease, add release notes based on changes since the previous prerelease. Otherwise, list the changes compared to the previous _final_ release. Start each breaking change with ⚠️, and end each change with a link to the PR. (Unlike the changelog, release notes accept `#123` syntax for linking to PRs.)
