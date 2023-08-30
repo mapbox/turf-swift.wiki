@@ -54,11 +54,7 @@ _Takes less than 5 minutes_
 
 If you aren’t personally listed as an owner of the Turf pod, you can [log in using the shared Mapbox account](https://github.com/mapbox/apple-internal/issues/11#issuecomment-422999005).
 
-Push the Turf podspec to CocoaPods trunk using the following command:
-
-```bash
-pod repo update && pod trunk push
-```
+CocoaPods trunk release should be triggered automatically in the `cocoapods-release` workflow as soon as you push tag with a `v` prefix. Double-check that it passed successfully.
 
 If the `pod trunk push` command fails due to warnings, open an issue about the warnings. If the warnings are benign, then rerun the rest of the commands passing `--allow-warnings`.
 
